@@ -1,0 +1,30 @@
+# Entornos virtuales
+.env
+.venv
+env/
+venv/
+ENV/
+env1/
+
+# Archivos compilados y temporales de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Notebooks (checkpoints)
+.ipynb_checkpoints/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Opcional: si no quieres subir el dataset original
+# data/
+# *.csv
